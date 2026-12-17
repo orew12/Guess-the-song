@@ -6,6 +6,64 @@
           <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
      </head>
      <body>
+     <section id = "home-screen">
+          <div class = "theme-picker">
+               <span>THEME:</span>
+               <buttonc class = "theme-dot active" data-accent ="#ec4899" data-secondary = "#8b5cf6" style="background: #ec4899;"></buttonc>
+               <button class = "theme-dot" data-accent = "#3b82f6" data-secondary="#06b6d4" style="background: #3b82f6;"></button>"
+               <button class = "theme-dot" data-accent ="#10b981" data-secondary="#34d399" style="background: #10b981;"></button>
+               <button class="theme-dot" data-accent="#f59e0b" data-secondary="#ef4444" style="background: #f59e0b;"></button>
+          </div>
           <h1> GUESS THE SONG </h1> 
+          <div class = "cd-row">
+               <div class = "cd-card" data-category = "western">
+                    <div class = "cd-disc western-disc">
+                         <div class = "cd-ring"></div>
+                         <div class = "cd-hole"></div>
+                    </div>
+                    <p class = "cd-label">WESTERN</p>
+               </div>
+
+               <div class = "cd-card" data-category="korean">
+                    <div class = "cd-disc korean-disc">
+                         <div class = "cd-ring"></div>
+                         <div class = "cd-hole"></div>
+                    </div>
+                    <p class = "cd-label"> KOREAN </p>
+               </div>
+               <div class = "cd-card" data-category="eastern">
+                    <div class = "cd-disc eastern-disc">
+                         <div class = "cd-ring"></div>
+                         <div class = "cd-hole"></div>
+                    </div>
+                    <p class = "cd-label"> EASTERN</p>
+               </div>
+          </div>
+     </section>
+     <section id = "game-screen" class = "hidden">
+          <div class = "game-card">
+               <div class = "top-bar">
+                    <button id = "back-btn" class = "ghost-btn"> ← CDs </button>
+                    <span id = "round-info"> ROUND 1 / 10 </span>
+                    <span id = "score-info"> SCORE: 0 </span>
+               </div>
+               <div id = "twist-banner" class = "twist-badge"> 🎲 TWIST: LOADING... </div>
+               <div class = "art-box">
+                    <img id = "album-art" src = "" alt = "Mystery Album Art" />
+               </div>
+               <div class = "audio-controls">
+                    <button id = "play-btn" class = "action-btn"> 🔊 Play Clip (4s) </button>
+                    <button id = "hint-btn" class = "ghost-btn"> 💡 Hint (+2s & Unblur) </button>
+               </div>
+               <div class = "guess-row">
+                    <input type = "text" id="guess-input" list="kpop-list" placeholder="Type the song title.." autocomplete = "off" />
+                    <datalist id = "kpop-list"></datalist>
+                    <button id = "guess-btn" class = "submit-btn"> GUESS </button>
+               </div>
+               <button id = "skip-btn" class = "skip-link"> SKIP SONG → </button>
+               <p id = "feedback-msg"></p>
+               </div>
+     </section>
+     <script src = "script.js"></script>
      </body>
 </html>
